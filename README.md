@@ -23,9 +23,10 @@
 ### 👩‍💻 About Me
 
 - 🎓 **Education**: Undergraduate in **Artificial Intelligence & Data Science (AI & DS)**.
-- 💡 **Core Expertise**: Building end-to-end Machine Learning pipelines, Generative AI applications (RAG & Multi-Agent systems), real-time computer vision applications, and data integrity monitoring platforms.
-- 🛠️ **Engineering Mindset**: Dedicated to writing maintainable, clean code and turning complex ML models into scalable, intuitive software products.
-- 🎯 **Looking For**: Opportunities to contribute to high-impact teams in **AI/ML Engineering**, **GenAI Development**, or **Full-Stack Intelligent Software Systems**.
+- 💻 **Software Engineering**: Building full-stack web apps (**React**, **Next.js**) and RESTful backends (**FastAPI**, **Flask**, **Express.js**) with **SQL/NoSQL** databases, **JWT/RBAC** auth, **Pytest** unit tests, and **CI/CD** workflows.
+- 💡 **AI, ML & Data Expertise**: Developing end-to-end Machine Learning pipelines, Generative AI applications (RAG & Multi-Agent systems), real-time computer vision apps, and data drift monitoring platforms.
+- 🛠️ **Engineering Mindset**: Focused on clean, modular code, automated testing, and shipping reliable software products from API to UI.
+- 🎯 **Looking For**: Opportunities in **Software Engineering (SDE)**, **Full-Stack Development**, **AI/ML Engineering**, or **GenAI Systems**.
 
 ### 🧠 Technical Skills & Arsenal
 
